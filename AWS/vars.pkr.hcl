@@ -7,7 +7,8 @@ variable "ami_prefix" {
 variable "ami_filter_name" {
   type        = string
   description = "The name of the AMI filter to use"
-  default     = "ubuntu/images/hvm-ssd-gp3/ubuntu-noble-24.04-amd64-server*"
+  # default     = "ubuntu/images/hvm-ssd-gp3/ubuntu-noble-24.04-amd64-server*"
+  default = "ubuntu/images/hvm-ssd-gp3/ubuntu-resolute-26.04-amd64-server-*"
 }
 
 variable "region" {

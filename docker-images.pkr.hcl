@@ -1,5 +1,5 @@
 source "docker" "ubuntu" {
-  image  = "ubuntu:22.04"
+  image  = "ubuntu:26.04"
   commit = true
 }
 
