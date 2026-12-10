@@ -42,6 +42,10 @@ containerd-rootless-setuptool.sh install-buildkit
 sudo loginctl enable-linger $USER
 # Reload the user services
 systemctl --user daemon-reload
+
+# if we don't do this volume mounts will be root
+# use AppArmor with rootless mode
+sudo nerdctl apparmor load
 # # Start the user services
 # systemctl --user start
 
